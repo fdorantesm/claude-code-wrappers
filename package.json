@@ -17,7 +17,7 @@
     "test:yaml": "bash tests/yaml/syntax.test.sh",
     "test:watch": "bun test --watch",
     "test:coverage": "bun test --coverage",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "exit 1",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
